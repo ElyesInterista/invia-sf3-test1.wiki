@@ -1,6 +1,5 @@
 Welcome to the invia-sf3-test1 wiki!
-
-![Register](![Login](http://test.elyesmejri.com/Capture.PNG))
+![Register](http://test.elyesmejri.com/Capture.PNG)
 ![Login](http://test.elyesmejri.com/Capture1.PNG)
 ![Licensed images](http://test.elyesmejri.com/Capture2.PNG)
 ![Image Creation ](http://test.elyesmejri.com/Capture3.PNG)
